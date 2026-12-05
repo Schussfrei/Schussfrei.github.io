@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detlef Stickel</title>
+<meta name="description" content="Detlef Stickel, Fachreferent Leistungssport beim Tischtennisclub Blau-Weiß Tuttlingen. Ansprechpartner im Verein, Kontakt per Telefon, WhatsApp oder E-Mail.">
+<meta property="og:title" content="Detlef Stickel · Fachreferent Leistungssport">
+<meta property="og:description" content="Ansprechpartner im Tischtennisclub Blau-Weiß Tuttlingen.">
+<meta property="og:image" content="img/vorschau.jpg">
+<meta property="og:type" content="profile">
+<link rel="artifact-thumbnail" href="img/vorschau.jpg">
+<style>
+/* VOICE  freundlich, sportlich, seriös: eine Visitenkarte, die man aufklappt
+   IDEA   die Vereins-Visitenkarte, vergrößert: dunkelblaue Rückseite mit Porträt, weiße Vorderseite mit Kontakt
+   PICTURE das Porträt in Vereinsfarben, randlos, geht in den blauen Grund über; die weiße Mittellinie einer Tischtennisplatte trennt die Bereiche
+   COLOUR Marine #0e2a44 (Grund), Vereinsblau #1d5a96, Trikot-Türkis #20a4d4 als Akzent, Weiß
+   TYPE   Systemschrift wie auf der Karte (Helvetica/Arial), fett für Namen; keine externen Schriften (Datenschutz)
+   LAYOUT Laptop: Porträt links randlos, Name und Kontaktknöpfe rechts; darunter Kontaktdaten neben Formular. Handy: Name, Bild, Knöpfe untereinander */
+:root{color-scheme:light dark;
+--navy:#0e2a44;--navy2:#123b5c;--blue:light-dark(#1d5a96,#5fa3e0);--teal:#20a4d4;
+--bg:light-dark(#ffffff,#0a1826);--ink:light-dark(#0f2235,#e8eef5);--muted:light-dark(#4b5d70,#a9b8c8);
+--panel:light-dark(#f2f6fa,#10243a);--line:light-dark(#d5dee8,#22405f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+
+/* Kopfzeile */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-block:14px}
+.brand{font-weight:700;text-decoration:none;font-size:17px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
+.top nav a{text-decoration:none;opacity:.85;padding:6px 0}
+.top nav a:hover,.top nav a:focus-visible{opacity:1;text-decoration:underline}
+
+/* Hero = Rückseite der Karte */
+.hero{background:radial-gradient(120% 90% at 20% 30%,var(--navy2),var(--navy) 70%);color:#fff;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:0 clamp(24px,4vw,64px);padding-top:clamp(20px,3vw,40px)}
+.photo{align-self:end;justify-self:center;width:100%;max-width:460px}
+.photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 22%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 22%);mask-composite:intersect}
+.intro{padding-block:clamp(24px,5vw,72px)}
+.club{color:#9fd3ec;font-weight:700;font-size:15px;margin:0 0 14px}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.role{font-size:clamp(20px,2.2vw,26px);font-weight:700;color:#7cc8ea;margin:14px 0 6px}
+.tag{font-size:18px;font-style:italic;color:#d6e3ef;margin:0}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px;max-width:560px}
+.btn{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;
+ background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;transition:background .15s,transform .15s}
+.btn:hover{background:rgba(255,255,255,.16)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.btn svg{width:24px;height:24px;flex:none}
+.btn small{display:block;font-weight:400;font-size:13px;opacity:.8}
+.btn.wa{background:#1faa59;border-color:#1faa59}
+.btn.wa:hover{background:#22bf64}
+/* Mittellinie der Platte */
+.netline{height:6px;background:var(--blue);border-top:2px solid #fff}
+
+/* Kontakt = Vorderseite der Karte */
+.contact{padding-block:clamp(40px,6vw,88px)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;color:var(--ink)}
+.lead{color:var(--muted);margin:0 0 28px;max-width:60ch}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 20px}
+dt{color:var(--blue);font-weight:700;padding:14px 0;border-top:1px solid var(--line)}
+dd{margin:0;padding:14px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+dd a{text-decoration:none;font-weight:600}
+dd a:hover{text-decoration:underline}
+.nowrap{white-space:nowrap}
+.save{margin-top:24px;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700}
+:root[data-theme=dark] .save{background:var(--blue);color:#06121e}
+.hint{font-size:14px;color:var(--muted);margin:10px 0 0}
+
+form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,36px)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+.field{margin-bottom:18px}
+input,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
+textarea{min-height:150px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:16px;min-height:52px;padding:12px 26px;border:0;border-radius:10px;background:var(--teal);color:#04202e;cursor:pointer}
+button:hover{filter:brightness(1.07)}
+.formnote{font-size:14px;color:var(--muted);margin:14px 0 0}
+.status{margin:14px 0 0;font-weight:600;color:var(--blue)}
+.status:empty{display:none}
+
+footer{background:var(--navy);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding-block:22px;font-size:15px}
+footer strong{font-size:17px}
+footer a{opacity:.85}
+footer .legal{display:flex;gap:20px}
+footer .legal a{padding:8px 0}
+footer .legal a:hover,footer .legal a:focus-visible{opacity:1}
+
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .intro{order:-1;padding-bottom:8px}
+ .photo{max-width:300px;margin-top:8px}
+ .actions{position:relative;z-index:1;margin-top:24px}
+ .contact .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){
+ .actions{grid-template-columns:minmax(0,1fr)}
+ .row{grid-template-columns:minmax(0,1fr);gap:0}
+ dl{grid-template-columns:minmax(0,1fr)}
+ dt{padding-bottom:0}
+ dd{border-top:0;padding-top:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#start">Detlef Stickel</a>
+  <nav aria-label="Seitennavigation">
+   <a href="#kontakt">Kontakt</a>
+   <a href="#nachricht">Nachricht schreiben</a>
+   <a href="https://www.ttc-tuttlingen.de" rel="noopener">Zum Verein</a>
+  </nav>
+ </div>
+</header>
+
+<main id="start">
+ <section class="hero">
+  <div class="wrap">
+   <div class="photo">
+    <img src="img/portrait.jpg" width="800" height="1000" alt="Porträt von Detlef Stickel im blauen Vereinstrikot">
+   </div>
+   <div class="intro">
+    <p class="club">Tischtennisclub Blau-Weiß Tuttlingen</p>
+    <h1>Detlef Stickel</h1>
+    <p class="role">Fachreferent Leistungssport</p>
+    <p class="tag">Ansprechpartner im Verein. Tischtennis mit Erfahrung.</p>
+    <div class="actions">
+     <a class="btn wa" href="https://wa.me/4917643062034" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+      <span>WhatsApp<small>Nachricht schreiben</small></span>
+     </a>
+     <a class="btn" href="tel:+4917643062034">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+      <span>Anrufen<small class="nowrap">0176 43062034</small></span>
+     </a>
+     <a class="btn" href="mailto:detlef.stickel@ttc-tuttlingen.de">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+      <span>E-Mail<small>direkt schreiben</small></span>
+     </a>
+     <a class="btn" href="kontakt/detlef-stickel.vcf" download="Detlef Stickel.vcf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>
+      <span>Kontakt speichern<small>ins Adressbuch</small></span>
+     </a>
+    </div>
+   </div>
+  </div>
+ </section>
+ <div class="netline" aria-hidden="true"></div>
+
+ <section class="contact" id="kontakt">
+  <div class="wrap">
+   <div>
+    <h2>So erreichen Sie mich</h2>
+    <p class="lead">Fragen zum Leistungssport, zum Training oder zum Verein? Melden Sie sich gern, am schnellsten per WhatsApp.</p>
+    <dl>
+     <dt>Mobil</dt><dd><a class="nowrap" href="tel:+4917643062034">0176 43062034</a></dd>
+     <dt>WhatsApp</dt><dd><a href="https://wa.me/4917643062034" rel="noopener">Chat öffnen</a></dd>
+     <dt>E-Mail</dt><dd><a href="mailto:detlef.stickel@ttc-tuttlingen.de">detlef.stickel@ttc-tuttlingen.de</a></dd>
+     <dt>Web</dt><dd><a href="https://www.ttc-tuttlingen.de" rel="noopener">www.ttc-tuttlingen.de</a></dd>
+     <dt>Verein</dt><dd>Tischtennisclub Blau-Weiß Tuttlingen</dd>
+    </dl>
+    <a class="save" href="kontakt/detlef-stickel.vcf" download="Detlef Stickel.vcf">Kontakt ins Adressbuch speichern</a>
+    <p class="hint">Die Datei öffnet sich auf dem Handy direkt in den Kontakten.</p>
+   </div>
+
+   <form id="nachricht" novalidate>
+    <h2>Nachricht schreiben</h2>
+    <p class="lead">Schreiben Sie kurz, worum es geht. Ich melde mich zurück.</p>
+    <div class="row">
+     <div class="field"><label for="f-name">Ihr Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+     <div class="field"><label for="f-mail">Ihre E-Mail oder Telefonnummer</label><input id="f-mail" name="kontakt" autocomplete="email" required></div>
+    </div>
+    <div class="field"><label for="f-betreff">Betreff</label><input id="f-betreff" name="betreff" placeholder="z. B. Probetraining"></div>
+    <div class="field"><label for="f-text">Nachricht</label><textarea id="f-text" name="nachricht" required></textarea></div>
+    <button type="submit">Nachricht vorbereiten</button>
+    <p class="status" id="f-status" role="status"></p>
+    <p class="formnote">Beim Absenden öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht. Es werden keine Daten auf dieser Seite gespeichert.</p>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <strong>Tischtennisclub Blau-Weiß Tuttlingen</strong>
+  <span>Detlef Stickel · Fachreferent Leistungssport</span>
+  <nav class="legal" aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
+ </div>
+</footer>
+
+<script>
+{
+ const f=document.getElementById('nachricht');
+ const st=document.getElementById('f-status');
+ f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const name=v('f-name'),kontakt=v('f-mail'),text=v('f-text');
+  if(!name||!kontakt||!text){st.textContent='Bitte Name, Kontaktmöglichkeit und Nachricht ausfüllen.';return}
+  const betreff=v('f-betreff')||'Anfrage über die Webseite';
+  const body=text+'\n\n'+name+'\n'+kontakt;
+  location.href='mailto:detlef.stickel@ttc-tuttlingen.de?subject='+encodeURIComponent(betreff)+'&body='+encodeURIComponent(body);
+  st.textContent='Ihr E-Mail-Programm sollte sich jetzt öffnen. Falls nicht: bitte direkt an detlef.stickel@ttc-tuttlingen.de schreiben.';
+ });
+}
+</script>
+</body>
+</html>
