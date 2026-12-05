@@ -80,6 +80,8 @@ dd a:hover{text-decoration:underline}
 
 form{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,36px)}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.row .field{display:flex;flex-direction:column}
+.row .field input{margin-top:auto}
 label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
 .field{margin-bottom:18px}
 input,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
@@ -183,7 +185,7 @@ footer .legal a:hover,footer .legal a:focus-visible{opacity:1}
     <p class="lead">Schreib mir kurz, worum es geht. Ich melde mich zurück.</p>
     <div class="row">
      <div class="field"><label for="f-name">Dein Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-     <div class="field"><label for="f-mail">Deine E-Mail oder Telefonnummer</label><input id="f-mail" name="kontakt" autocomplete="email" required></div>
+     <div class="field"><label for="f-mail">E-Mail oder Telefon</label><input id="f-mail" name="kontakt" autocomplete="email" required></div>
     </div>
     <div class="field"><label for="f-betreff">Betreff</label><input id="f-betreff" name="betreff" placeholder="z. B. Hier sende ich dir meine Kontaktdaten"></div>
     <div class="field"><label for="f-text">Nachricht</label><textarea id="f-text" name="nachricht" required></textarea></div>
